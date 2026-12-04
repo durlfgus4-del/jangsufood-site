@@ -62,7 +62,7 @@ button.send:disabled{opacity:.6}
 <form id="f" novalidate>
 <h2>1. 품목과 수량 (팩)</h2>
 <div class="items">
-  <div class="item"><b>350g</b><small>썬 제품 · 4,100원 · 박스당 35팩</small><div class="qty"><button type="button" data-k="q350" data-d="-1" aria-label="350g 빼기">−</button><input id="q350" inputmode="numeric" value="0" aria-label="350g 수량"><button type="button" data-k="q350" data-d="1" aria-label="350g 더하기">+</button></div></div>
+  <div class="item"><b>350g</b><small>썬 제품 · 4,100원 · 박스당 40팩</small><div class="qty"><button type="button" data-k="q350" data-d="-1" aria-label="350g 빼기">−</button><input id="q350" inputmode="numeric" value="0" aria-label="350g 수량"><button type="button" data-k="q350" data-d="1" aria-label="350g 더하기">+</button></div></div>
   <div class="item"><b>525g</b><small>썬 제품 · 6,150원 · 박스당 25팩</small><div class="qty"><button type="button" data-k="q525" data-d="-1" aria-label="525g 빼기">−</button><input id="q525" inputmode="numeric" value="0" aria-label="525g 수량"><button type="button" data-k="q525" data-d="1" aria-label="525g 더하기">+</button></div></div>
   <div class="item"><b>700g</b><small>통 제품 · 7,200원 · 박스당 20팩</small><div class="qty"><button type="button" data-k="q700" data-d="-1" aria-label="700g 빼기">−</button><input id="q700" inputmode="numeric" value="0" aria-label="700g 수량"><button type="button" data-k="q700" data-d="1" aria-label="700g 더하기">+</button></div></div>
   <div class="item"><b>순살 300g</b><small>7,100원 · 박스당 35팩</small><div class="qty"><button type="button" data-k="q300" data-d="-1" aria-label="순살 빼기">−</button><input id="q300" inputmode="numeric" value="0" aria-label="순살 수량"><button type="button" data-k="q300" data-d="1" aria-label="순살 더하기">+</button></div></div>
@@ -98,7 +98,7 @@ button.send:disabled{opacity:.6}
 </main>
 <script>
 (function(){
-var P={q350:[4100,35,'350g'],q525:[6150,25,'525g'],q700:[7200,20,'700g'],q300:[7100,35,'순살 300g']};
+var P={q350:[4100,40,'350g'],q525:[6150,25,'525g'],q700:[7200,20,'700g'],q300:[7100,35,'순살 300g']};
 var $=function(i){return document.getElementById(i)};
 var won=function(n){return n.toLocaleString('ko-KR')+'원'};
 function q(k){var v=parseInt(($(k).value||'').replace(/\D/g,''),10);return isNaN(v)?0:v}
